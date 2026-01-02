@@ -7,7 +7,7 @@ const Hotel = () => {
   return (
     <div className="pt-10 pb-8">
       <SectionHeading heading="Recommended Hotels" />
-      <div className="mx-auto mt-16 flex w-[80%] flex-wrap justify-center gap-8">
+      <div className="mx-auto mt-16 flex w-[95%] flex-wrap justify-center gap-8">
         {hotelsData.map((data, i) => {
           return (
             <div

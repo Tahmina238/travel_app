@@ -8,7 +8,7 @@ const News = () => {
       {/* section heading */}
       <SectionHeading heading="Exiting Travel News for You" />
       {/* news */}
-      <div className="mx-auto mt-4 flex w-[80%] flex-wrap justify-center gap-8">
+      <div className="mx-auto mt-4 flex w-[95%] flex-wrap justify-center gap-8">
         <div data-aos="fade-right" data-aos-anchor-placement="top-center">
           <NewsCard
             image="https://i.ibb.co/sJsZq0YL/n1.jpg"
