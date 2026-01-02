@@ -9,7 +9,7 @@ type Props = {
     location: string;
     rating: number;
     reviews: string;
-    price: number;
+    price: string;
   };
 };
 
