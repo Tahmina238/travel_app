@@ -2,8 +2,8 @@ import React from "react";
 
 const page = () => {
   return (
-    <div className="h-full w-full">
-      <h1>About page</h1>
+    <div className="h-screen w-full">
+      <h1>Cooming soon......</h1>
     </div>
   );
 };
